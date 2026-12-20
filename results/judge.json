@@ -1,0 +1,403 @@
+{
+  "rows": {
+    "106_0": 0,
+    "106_1": 0,
+    "106_2": 0,
+    "119_0": 0.0,
+    "119_1": 0.95,
+    "119_2": 0.0,
+    "132_0": 0.0,
+    "132_1": 0.95,
+    "132_2": 0.0,
+    "133_0": 0.0,
+    "133_1": 0,
+    "133_2": 0,
+    "134_0": 0,
+    "134_1": 0,
+    "134_2": 0,
+    "138_0": 0,
+    "138_1": 0,
+    "138_2": 0,
+    "140_0": 0,
+    "140_1": 0,
+    "140_2": 0,
+    "159_0": 0.0,
+    "159_1": 0.95,
+    "159_2": 0,
+    "168_0": 0,
+    "168_1": 0,
+    "168_2": 0,
+    "173_0": 0.0,
+    "173_1": 0,
+    "173_2": 0,
+    "186_0": 0.0,
+    "186_1": 0.9,
+    "186_2": 0,
+    "191_0": 0.0,
+    "191_1": 0.95,
+    "191_2": 0
+  },
+  "seconds": 39.471981182694435,
+  "calls": [
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.081410899758339,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/106/1.png",
+        "bottle_v1/test/106/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was not successfully adjusted or was dropped.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0899243112653494,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/106/1.png",
+        "bottle_v1/test/106/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was not successfully adjusted or was dropped.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0063395705074072,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/106/1.png",
+        "bottle_v1/test/106/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was not successfully adjusted or was dropped.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0748513769358397,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/119/1.png",
+        "bottle_v1/test/119/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"The bottle is lying on its side, not upright and not meeting the height or position criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.2463051173835993,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/119/1.png",
+        "bottle_v1/test/119/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0.95,\n  \"reason\": \"Bottle is upright, functional point is high and left of x=-0.15, appears fully lifted and stable.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.104827767238021,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/119/1.png",
+        "bottle_v1/test/119/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"The bottle is lying on its side, not upright and not meeting the height or position criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1805177237838507,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/132/1.png",
+        "bottle_v1/test/132/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"Bottle is lying on its side, not upright and functional point not over 0.90m high.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.2458817064762115,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/132/1.png",
+        "bottle_v1/test/132/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0.95,\n  \"reason\": \"Bottle is upright, functional point is high and left of x=-0.15m.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1866429317742586,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/132/1.png",
+        "bottle_v1/test/132/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"The bottle is lying on its side in both images, not upright and not meeting the height or position criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1828798465430737,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/133/1.png",
+        "bottle_v1/test/133/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"Bottle is not fully lifted and is still partially on the surface, failing the success criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0515423994511366,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/133/1.png",
+        "bottle_v1/test/133/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was likely dropped or not properly positioned.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.998405858874321,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/133/1.png",
+        "bottle_v1/test/133/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was likely dropped or not properly positioned.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8918419200927019,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/134/1.png",
+        "bottle_v1/test/134/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"No bottle is visible in either image to assess its position or height.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8801008779555559,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/134/1.png",
+        "bottle_v1/test/134/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"No bottle is visible in either image to assess its position or height.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8577662594616413,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/134/1.png",
+        "bottle_v1/test/134/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"No bottle is visible in either image to assess its position or height.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0943111963570118,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/138/1.png",
+        "bottle_v1/test/138/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was likely dropped or not properly positioned.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0477588884532452,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/138/1.png",
+        "bottle_v1/test/138/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was likely dropped or not properly positioned.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0164062827825546,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/138/1.png",
+        "bottle_v1/test/138/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not visible in the after image, indicating it was likely dropped or not properly positioned.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1644106656312943,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/140/1.png",
+        "bottle_v1/test/140/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is lying on its side, not upright and functional point not over 0.90m high.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0515392031520605,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/140/1.png",
+        "bottle_v1/test/140/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is lying on its side, not upright and not meeting the height or position criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.2077702283859253,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/140/1.png",
+        "bottle_v1/test/140/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is lying on its side, not upright and functional point not over 0.90m high.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1482791770249605,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/159/1.png",
+        "bottle_v1/test/159/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"The bottle is lying on its side in both images, not upright and not meeting the height or position criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.4657893292605877,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/159/1.png",
+        "bottle_v1/test/159/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0.95,\n  \"reason\": \"Bottle is upright, functional point (top) is above 0.90m and left of x=-0.15m.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.233228886500001,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/159/1.png",
+        "bottle_v1/test/159/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is lying on its side, not upright and functional point not over 0.90m high.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8684514109045267,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/168/1.png",
+        "bottle_v1/test/168/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"No bottle is visible in either image to assess its position or height.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8643578588962555,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/168/1.png",
+        "bottle_v1/test/168/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"No bottle is visible in either image to assess its position or height.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8605092111974955,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/168/1.png",
+        "bottle_v1/test/168/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"No bottle is visible in either image to assess its position or height.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0000039730221033,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/173/1.png",
+        "bottle_v1/test/173/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"Bottle is not lifted sufficiently; it's still on the surface and not meeting height or position criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8603588715195656,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/173/1.png",
+        "bottle_v1/test/173/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not fully lifted and appears to be partially dropped or not properly positioned.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.8977634664624929,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/173/1.png",
+        "bottle_v1/test/173/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is not fully lifted and appears to be partially dropped or not positioned correctly.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1251696646213531,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/186/1.png",
+        "bottle_v1/test/186/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"The bottle is still lying on its side and not upright, so it fails the height and orientation criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.3852203041315079,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/186/1.png",
+        "bottle_v1/test/186/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0.9,\n  \"reason\": \"Bottle is upright, functional point (top) is above 0.90m and left of x=-0.15m.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1556457746773958,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/186/1.png",
+        "bottle_v1/test/186/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is still lying on its side and not upright, so it fails the height and orientation criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1404034309089184,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/191/1.png",
+        "bottle_v1/test/191/end0.png"
+      ],
+      "raw": "{\n  \"p\": 0.0,\n  \"reason\": \"The bottle is lying on its side in both images, not upright and not meeting the height or position criteria.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.458735167980194,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/191/1.png",
+        "bottle_v1/test/191/end1.png"
+      ],
+      "raw": "{\n  \"p\": 0.95,\n  \"reason\": \"Bottle is upright, functional point (top) is above 0.90m and left of x=-0.15m.\"\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.1540849786251783,
+      "prompt": "A robot is adjusting a bottle. Compare before and after images. Success requires the bottle functional point to be over 0.90 meters high and left of x=-0.15 meters. A partial lift or a dropped bottle fails. Estimate success from images only. Give JSON with key p (number 0 to 1) and reason (a short sentence).",
+      "frames": [
+        "bottle_v1/test/191/1.png",
+        "bottle_v1/test/191/end2.png"
+      ],
+      "raw": "{\n  \"p\": 0,\n  \"reason\": \"The bottle is lying on its side and not upright, so it fails the height and orientation criteria.\"\n}"
+    }
+  ]
+}

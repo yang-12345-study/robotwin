@@ -1,0 +1,12 @@
+{
+  "format": "cloudrobo_wm.initialization.v1",
+  "purpose": "Post-training initialization only; not the evaluated checkpoint",
+  "files": [
+    {
+      "path": "initialization_bf16.safetensors",
+      "bytes": 14133497112,
+      "sha256": "9e105d2f047dfa482dfd172ea912ffbcedd8ae5de35143ffe91c502076160a59",
+      "url": "https://huggingface.co/CloudRobo/CloudRobo-WM-1.0-RoboTwin-20261111/resolve/3913b14f08e33bdec044b15bbec94c6bf4c7a750/pretrain/initialization_bf16.safetensors"
+    }
+  ]
+}

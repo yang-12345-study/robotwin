@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# Preserve original URDF asset bytes: runtime checks and manifests pin strict SHA256.
+# Limit whitespace exceptions to these two URDF files; other source checks remain enabled.
+source_inference/configs/kinematics/arx5_description_isaac.urdf -text whitespace=-blank-at-eol,-blank-at-eof
+source_inference/configs/kinematics/urdf/arx5_description_isaac.urdf -text whitespace=-blank-at-eol,-blank-at-eof

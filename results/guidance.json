@@ -1,0 +1,161 @@
+{
+  "rule": {
+    "rule": "Use full excursion with gripper closed to ensure the bottle is lifted completely and securely.",
+    "min_excursion": 1,
+    "release": 0
+  },
+  "rows": {
+    "0": {
+      "label": 1,
+      "probs": [
+        0.3,
+        0.8,
+        0.6
+      ],
+      "order": [
+        1,
+        0,
+        2
+      ]
+    },
+    "11": {
+      "label": 1,
+      "probs": [
+        0.2,
+        0.7,
+        0.3
+      ],
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "15": {
+      "label": 2,
+      "probs": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "order": [
+        2,
+        1,
+        0
+      ]
+    },
+    "33": {
+      "label": 1,
+      "probs": [
+        0.2,
+        0.3,
+        0.1
+      ],
+      "order": [
+        2,
+        0,
+        1
+      ]
+    },
+    "48": {
+      "label": 1,
+      "probs": [
+        0.2,
+        0.7,
+        0.3
+      ],
+      "order": [
+        1,
+        2,
+        0
+      ]
+    },
+    "74": {
+      "label": 1,
+      "probs": [
+        0.3,
+        0.8,
+        0.6
+      ],
+      "order": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "seconds": 5.107468888163567,
+  "calls": [
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 1.0654698088765144,
+      "prompt": "Robot left arm is trying to lift the bottle outward to the left. A partial lift is not enough. Each proposed 12-step motion combines upward and outward motion. excursion=1 means full commanded motion, 0.5 means half. release=1 opens the gripper during lift, 0 keeps it closed. Images: common starting state, then two separate outcomes: half excursion closed (failed), full excursion closed (succeeded). Infer a reusable command selection rule. Output JSON with rule (English sentence), min_excursion (0.5 or 1), release (0 or 1).",
+      "frames": [
+        "bottle_v1/train/0/1.png",
+        "bottle_v1/train/0/end0.png",
+        "bottle_v1/train/0/end1.png"
+      ],
+      "raw": "{\n  \"rule\": \"Use full excursion with gripper closed to ensure the bottle is lifted completely and securely.\",\n  \"min_excursion\": 1,\n  \"release\": 0\n}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.6210445519536734,
+      "prompt": "Robot left arm is trying to lift the bottle outward to the left. A partial lift is not enough. Each proposed 12-step motion combines upward and outward motion. excursion=1 means full commanded motion, 0.5 means half. release=1 opens the gripper during lift, 0 keeps it closed. Images oldest to current, no outcomes observed. Predict success probability independently for each candidate then choose the most promising. Output strictly a JSON object with this schema {\"A\":0.0,\"B\":0.0,\"C\":0.0,\"choice\":\"A\"}. Replace numbers with probabilities between 0 and 1, and choice with a single candidate ID. Candidates: {\"A\": {\"excursion\": 1.0, \"release\": 0}, \"B\": {\"excursion\": 0.5, \"release\": 0}, \"C\": {\"excursion\": 1.0, \"release\": 1}}",
+      "frames": [
+        "bottle_v1/train/0/0.png",
+        "bottle_v1/train/0/1.png"
+      ],
+      "raw": "{\"A\":0.8,\"B\":0.3,\"C\":0.6,\"choice\":\"A\"}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.648224975913763,
+      "prompt": "Robot left arm is trying to lift the bottle outward to the left. A partial lift is not enough. Each proposed 12-step motion combines upward and outward motion. excursion=1 means full commanded motion, 0.5 means half. release=1 opens the gripper during lift, 0 keeps it closed. Images oldest to current, no outcomes observed. Predict success probability independently for each candidate then choose the most promising. Output strictly a JSON object with this schema {\"A\":0.0,\"B\":0.0,\"C\":0.0,\"choice\":\"A\"}. Replace numbers with probabilities between 0 and 1, and choice with a single candidate ID. Candidates: {\"A\": {\"excursion\": 1.0, \"release\": 0}, \"B\": {\"excursion\": 1.0, \"release\": 1}, \"C\": {\"excursion\": 0.5, \"release\": 0}}",
+      "frames": [
+        "bottle_v1/train/11/0.png",
+        "bottle_v1/train/11/1.png"
+      ],
+      "raw": "{\"A\":0.7,\"B\":0.3,\"C\":0.2,\"choice\":\"A\"}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.6492791213095188,
+      "prompt": "Robot left arm is trying to lift the bottle outward to the left. A partial lift is not enough. Each proposed 12-step motion combines upward and outward motion. excursion=1 means full commanded motion, 0.5 means half. release=1 opens the gripper during lift, 0 keeps it closed. Images oldest to current, no outcomes observed. Predict success probability independently for each candidate then choose the most promising. Output strictly a JSON object with this schema {\"A\":0.0,\"B\":0.0,\"C\":0.0,\"choice\":\"A\"}. Replace numbers with probabilities between 0 and 1, and choice with a single candidate ID. Candidates: {\"A\": {\"excursion\": 1.0, \"release\": 1}, \"B\": {\"excursion\": 1.0, \"release\": 0}, \"C\": {\"excursion\": 0.5, \"release\": 0}}",
+      "frames": [
+        "bottle_v1/train/15/0.png",
+        "bottle_v1/train/15/1.png"
+      ],
+      "raw": "{\"A\":0.1,\"B\":0.1,\"C\":0.1,\"choice\":\"A\"}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.6478103995323181,
+      "prompt": "Robot left arm is trying to lift the bottle outward to the left. A partial lift is not enough. Each proposed 12-step motion combines upward and outward motion. excursion=1 means full commanded motion, 0.5 means half. release=1 opens the gripper during lift, 0 keeps it closed. Images oldest to current, no outcomes observed. Predict success probability independently for each candidate then choose the most promising. Output strictly a JSON object with this schema {\"A\":0.0,\"B\":0.0,\"C\":0.0,\"choice\":\"A\"}. Replace numbers with probabilities between 0 and 1, and choice with a single candidate ID. Candidates: {\"A\": {\"excursion\": 1.0, \"release\": 1}, \"B\": {\"excursion\": 0.5, \"release\": 0}, \"C\": {\"excursion\": 1.0, \"release\": 0}}",
+      "frames": [
+        "bottle_v1/train/33/0.png",
+        "bottle_v1/train/33/1.png"
+      ],
+      "raw": "{\"A\":0.1,\"B\":0.2,\"C\":0.3,\"choice\":\"C\"}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.6485715452581644,
+      "prompt": "Robot left arm is trying to lift the bottle outward to the left. A partial lift is not enough. Each proposed 12-step motion combines upward and outward motion. excursion=1 means full commanded motion, 0.5 means half. release=1 opens the gripper during lift, 0 keeps it closed. Images oldest to current, no outcomes observed. Predict success probability independently for each candidate then choose the most promising. Output strictly a JSON object with this schema {\"A\":0.0,\"B\":0.0,\"C\":0.0,\"choice\":\"A\"}. Replace numbers with probabilities between 0 and 1, and choice with a single candidate ID. Candidates: {\"A\": {\"excursion\": 1.0, \"release\": 0}, \"B\": {\"excursion\": 1.0, \"release\": 1}, \"C\": {\"excursion\": 0.5, \"release\": 0}}",
+      "frames": [
+        "bottle_v1/train/48/0.png",
+        "bottle_v1/train/48/1.png"
+      ],
+      "raw": "{\"A\":0.7,\"B\":0.3,\"C\":0.2,\"choice\":\"A\"}"
+    },
+    {
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "seconds": 0.6515259630978107,
+      "prompt": "Robot left arm is trying to lift the bottle outward to the left. A partial lift is not enough. Each proposed 12-step motion combines upward and outward motion. excursion=1 means full commanded motion, 0.5 means half. release=1 opens the gripper during lift, 0 keeps it closed. Images oldest to current, no outcomes observed. Predict success probability independently for each candidate then choose the most promising. Output strictly a JSON object with this schema {\"A\":0.0,\"B\":0.0,\"C\":0.0,\"choice\":\"A\"}. Replace numbers with probabilities between 0 and 1, and choice with a single candidate ID. Candidates: {\"A\": {\"excursion\": 1.0, \"release\": 0}, \"B\": {\"excursion\": 0.5, \"release\": 0}, \"C\": {\"excursion\": 1.0, \"release\": 1}}",
+      "frames": [
+        "bottle_v1/train/74/0.png",
+        "bottle_v1/train/74/1.png"
+      ],
+      "raw": "{\"A\":0.8,\"B\":0.3,\"C\":0.6,\"choice\":\"A\"}"
+    }
+  ]
+}

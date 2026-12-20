@@ -1,0 +1,27 @@
+# Large/generated files
+assets/
+RoboTwin/assets/
+RoboTwin/data/
+**/__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.zst
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.log
+runs/
+results/videos/
+# local/server files
+local.sh
+*.key
+.env
