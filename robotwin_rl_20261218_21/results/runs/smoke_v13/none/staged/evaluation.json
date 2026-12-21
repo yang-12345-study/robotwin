@@ -1,0 +1,38 @@
+{
+  "steps": 8192,
+  "training_seconds": 120.12688171998889,
+  "hints_replaced": 0,
+  "hints_by_kind": {
+    "descend": 0,
+    "close": 0
+  },
+  "official_success_rate": 0.0,
+  "reached": {
+    "close": 0.0,
+    "lift": 0.0,
+    "transport": 0.0
+  },
+  "evaluations": [
+    {
+      "seed": 1000000,
+      "side": 1,
+      "max_stage": 0,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": 0.0,
+      "goal_dist": 0.31764608906177366
+    },
+    {
+      "seed": 1000001,
+      "side": 1,
+      "max_stage": 0,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": 0.0,
+      "goal_dist": 0.32390389919775875
+    }
+  ],
+  "unstable_seeds": []
+}

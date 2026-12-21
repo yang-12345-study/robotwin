@@ -1,0 +1,17 @@
+{
+  "out": "runs/phase1v3_waypoint_armonly_std03_20261218",
+  "steps": [
+    200000,
+    1,
+    1
+  ],
+  "rollout": 128,
+  "horizon": 160,
+  "eval": 10,
+  "seed": 0,
+  "arm_only": true,
+  "log_std_init": -1.2,
+  "use_sde": false,
+  "eval_every": 20000,
+  "curve_eval": 5
+}

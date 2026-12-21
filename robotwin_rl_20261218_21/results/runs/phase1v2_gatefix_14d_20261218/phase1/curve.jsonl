@@ -1,0 +1,6 @@
+{"step": 20000, "stage_success_rate": 0.6, "mean_final_distance": 0.28364375227331107}
+{"step": 40000, "stage_success_rate": 0.0, "mean_final_distance": 0.4524689482028862}
+{"step": 60000, "stage_success_rate": 0.0, "mean_final_distance": 0.4631476883183324}
+{"step": 80000, "stage_success_rate": 0.0, "mean_final_distance": 0.49009087828170317}
+{"step": 100000, "stage_success_rate": 0.0, "mean_final_distance": 0.758729427201003}
+{"step": 120000, "stage_success_rate": 0.0, "mean_final_distance": 0.7734289043224196}

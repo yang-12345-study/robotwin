@@ -1,0 +1,91 @@
+Using cpu device
+v8 (orientation-aware, mirrored) phase 1: 4096 steps, 8 envs x 256
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Exception traceback:
+Traceback (most recent call last):
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+missing pytorch3d
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Unstable training layout: 2029278131
+Unstable training layout: 1343132101
+
+Unstable training layout: 185758887
+Unstable training layout: 1368590884
+Unstable training layout: 2025311453
+Unstable training layout: 1098634959
+
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+
+CURVE {"step": 2048, "stage_success_rate": 0.0, "mean_final_distance": 0.39413899836776617, "mean_rot_deg": 116.87583071200896, "reached_waypoint1": 0.0, "disturbed": 0.0}
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 160      |
+|    ep_rew_mean     | -0.305   |
+|    success_rate    | 0        |
+| time/              |          |
+|    fps             | 36       |
+|    iterations      | 1        |
+|    time_elapsed    | 56       |
+|    total_timesteps | 2048     |
+---------------------------------
+
+Unstable training layout: 662442993
+
+Unstable training layout: 642407867
+Unstable training layout: 163426494
+Unstable training layout: 2041204318
+Unstable training layout: 1735423752
+Unstable training layout: 1007914104
+
+CURVE {"step": 4096, "stage_success_rate": 0.0, "mean_final_distance": 0.3986865451358981, "mean_rot_deg": 98.48474997148836, "reached_waypoint1": 0.0, "disturbed": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 160         |
+|    ep_rew_mean          | -0.15       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 56          |
+|    iterations           | 2           |
+|    time_elapsed         | 72          |
+|    total_timesteps      | 4096        |
+| train/                  |             |
+|    approx_kl            | 0.018819895 |
+|    clip_fraction        | 0.188       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.53       |
+|    explained_variance   | 0.366       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.191       |
+|    n_updates            | 10          |
+|    policy_gradient_loss | -0.0352     |
+|    std                  | 0.301       |
+|    value_loss           | 0.452       |
+-----------------------------------------
+
+{"phase": 1, "steps": 4096, "training_seconds": 72.44522318599775, "stage_success_rate": 0.0, "official_success_rate": 0.0, "evaluations": [{"seed": 1000000, "side": 1, "step": 160, "stage_success": false, "official_success": false, "distance": 0.40897990023701614, "horizontal": 0.407942200281392, "rot_deg": 82.86866084771651, "gripper": 1.0, "bottle_height": 0.7754647584609572, "waypoint": 0, "disturbed": false}, {"seed": 1000001, "side": 1, "step": 160, "stage_success": false, "official_success": false, "distance": 0.40782839666205123, "horizontal": 0.40730672978543736, "rot_deg": 86.13627777569114, "gripper": 1.0, "bottle_height": 0.7755371185177926, "waypoint": 0, "disturbed": false}], "unstable_seeds": []}

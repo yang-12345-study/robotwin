@@ -1,0 +1,115 @@
+{
+  "phase": 1,
+  "steps": 401408,
+  "training_seconds": 4166.0639941729605,
+  "stage_success_rate": 0.6,
+  "official_success_rate": 0.0,
+  "evaluations": [
+    {
+      "seed": 1000000,
+      "step": 160,
+      "stage_success": false,
+      "official_success": false,
+      "distance": 0.3033314770614989,
+      "bottle_height": 0.7754647584609572,
+      "waypoint": 0,
+      "disturbed": false
+    },
+    {
+      "seed": 1000001,
+      "step": 160,
+      "stage_success": false,
+      "official_success": false,
+      "distance": 0.3152404444269669,
+      "bottle_height": 0.7755371185177926,
+      "waypoint": 0,
+      "disturbed": false
+    },
+    {
+      "seed": 1000003,
+      "step": 100,
+      "stage_success": true,
+      "official_success": false,
+      "distance": 0.009996027040616683,
+      "bottle_height": 0.7736047714213972,
+      "waypoint": 1,
+      "disturbed": false
+    },
+    {
+      "seed": 1000004,
+      "step": 100,
+      "stage_success": true,
+      "official_success": false,
+      "distance": 0.011386457115418736,
+      "bottle_height": 0.7754792440288351,
+      "waypoint": 1,
+      "disturbed": false
+    },
+    {
+      "seed": 1000007,
+      "step": 91,
+      "stage_success": true,
+      "official_success": false,
+      "distance": 0.010139913105369852,
+      "bottle_height": 0.7736077164769433,
+      "waypoint": 1,
+      "disturbed": false
+    },
+    {
+      "seed": 1000008,
+      "step": 160,
+      "stage_success": false,
+      "official_success": false,
+      "distance": 0.3121659808277517,
+      "bottle_height": 0.7754879342510486,
+      "waypoint": 0,
+      "disturbed": false
+    },
+    {
+      "seed": 1000009,
+      "step": 160,
+      "stage_success": false,
+      "official_success": false,
+      "distance": 0.29258661944144887,
+      "bottle_height": 0.7736128391983595,
+      "waypoint": 0,
+      "disturbed": false
+    },
+    {
+      "seed": 1000011,
+      "step": 96,
+      "stage_success": true,
+      "official_success": false,
+      "distance": 0.01194259790440427,
+      "bottle_height": 0.7736155777229264,
+      "waypoint": 1,
+      "disturbed": false
+    },
+    {
+      "seed": 1000012,
+      "step": 94,
+      "stage_success": true,
+      "official_success": false,
+      "distance": 0.012093965043963425,
+      "bottle_height": 0.7736126743884086,
+      "waypoint": 1,
+      "disturbed": false
+    },
+    {
+      "seed": 1000013,
+      "step": 89,
+      "stage_success": true,
+      "official_success": false,
+      "distance": 0.011105083161091735,
+      "bottle_height": 0.7755057435108399,
+      "waypoint": 1,
+      "disturbed": false
+    }
+  ],
+  "unstable_seeds": [
+    1000002,
+    1000005,
+    1000006,
+    1000010
+  ]
+}

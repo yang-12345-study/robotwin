@@ -1,0 +1,4 @@
+JUDGED 96 pos=36 neg=60 role=descend variant=crop_hr shots=['s2/1900003_050', 's5/1900001_150', 's0/1900002_040', 's0/1900002_035'] seconds=75
+JUDGED 96 pos=60 neg=36 role=close variant=crop_hr shots=['s5/1900001_150', 's2/1900003_050', 's0/1900002_035', 's0/1900002_040'] seconds=77
+JUDGED 108 pos=48 neg=60 role=grasped variant=crop_hr shots=['s0/1900001_050', 's5/1900001_150', 's2/1900003_050', 's0/1900002_070'] seconds=71
+JUDGED 108 pos=48 neg=60 role=lifted variant=crop_hr shots=['s0/1900001_065', 's0/1900003_051', 's5/1900002_150', 's0/1900002_070'] seconds=75

@@ -1,0 +1,74 @@
+{
+  "out": "runs/hint_v13_truth_s0_20261221",
+  "hint": "truth",
+  "steps": 1500000,
+  "n_envs": 8,
+  "rollout_total": 2048,
+  "batch": 256,
+  "lr": 0.0001,
+  "horizon": 250,
+  "eval": 10,
+  "seed": 0,
+  "log_std_init": -1.2,
+  "eval_every": 40000,
+  "curve_eval": 10,
+  "vlm_url": "http://127.0.0.1:18086/v1",
+  "budget": 3,
+  "stall_steps": 10,
+  "stall_move": 0.01,
+  "cooldown": 10,
+  "descend_steps": 10,
+  "close_steps": 8,
+  "align_tol": 0.03,
+  "near": 0.15,
+  "open_cmd": 0.8,
+  "truth_close": 0.02,
+  "ACTION": "ee_delta",
+  "VERSION": "staged_hint_v13",
+  "BASE": "staged_v12",
+  "TASK": "full adjust_bottle",
+  "HINT_CFG": {
+    "budget": 3,
+    "stall_steps": 10,
+    "stall_move": 0.01,
+    "cooldown": 10,
+    "descend_steps": 10,
+    "close_steps": 8,
+    "align_tol": 0.03,
+    "near": 0.15,
+    "open_cmd": 0.8,
+    "truth_close": 0.02
+  },
+  "HINT_ACTION": {
+    "descend": "v10.scripted_action(obs)",
+    "close": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0
+    ]
+  },
+  "POS_STEP": 0.01,
+  "ROT_STEP": 0.05,
+  "GOAL": {
+    "-1.0": [
+      -0.25,
+      -0.12,
+      0.95
+    ],
+    "1.0": [
+      0.25,
+      -0.12,
+      0.95
+    ]
+  },
+  "CLOSE_DONE": 0.2,
+  "MISS_GRIP": 0.05,
+  "LIFT_DONE": 0.08,
+  "HORIZ_TOL": 0.015,
+  "RT_VISUAL_ROBOT": "1",
+  "RT_FAST_STATE": "1"
+}

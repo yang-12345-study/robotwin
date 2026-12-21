@@ -1,0 +1,10 @@
+2026-12-21 15:55:23 queue start pid=2268678
+2026-12-21 15:55:23 start runs/hint_v13_vlm_s0_20261221 pid=2268680 gpu=4
+2026-12-21 15:55:23 start runs/hint_v13_truth_s0_20261221 pid=2268682 gpu=0
+2026-12-21 15:55:23 start runs/hint_v13_random_s0_20261221 pid=2268684 gpu=0
+2026-12-21 15:55:23 start runs/hint_v13_vlm_s1_20261221 pid=2268686 gpu=4
+2026-12-21 15:55:23 start runs/hint_v13_truth_s1_20261221 pid=2268688 gpu=0
+2026-12-21 15:55:23 start runs/hint_v13_random_s1_20261221 pid=2268690 gpu=0
+2026-12-21 15:55:23 start runs/hint_v13_vlm_s2_20261221 pid=2268692 gpu=4
+2026-12-21 15:55:23 start runs/hint_v13_truth_s2_20261221 pid=2268694 gpu=0
+2026-12-21 15:55:23 start runs/hint_v13_random_s2_20261221 pid=2268696 gpu=0

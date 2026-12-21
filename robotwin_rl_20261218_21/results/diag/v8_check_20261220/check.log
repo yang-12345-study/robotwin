@@ -1,0 +1,24 @@
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Exception traceback:
+Traceback (most recent call last):
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+missing pytorch3d
+EXPERT seed 1000000 right start_rot 109 | pre_err 0.003 pre_rot 0.5 switch True | dist 0.011 horiz 0.010 rot 0.7 gripper 1.00 success False | lifted True dz 0.100
+EXPERT seed 1000001 right start_rot 115 | pre_err 0.003 pre_rot 0.5 switch True | dist 0.010 horiz 0.009 rot 0.7 gripper 1.00 success True | lifted True dz 0.099
+EXPERT seed 1000003 left start_rot 110 | pre_err 0.003 pre_rot 0.3 switch True | dist 0.003 horiz 0.001 rot 0.6 gripper 1.00 success True | lifted True dz 0.099
+EXPERT seed 1000004 left start_rot 117 | pre_err 0.003 pre_rot 0.3 switch True | dist 0.013 horiz 0.012 rot 0.8 gripper 1.00 success False | lifted True dz 0.100
+EXPERT seed 1000007 left start_rot 109 | pre_err 0.003 pre_rot 0.5 switch True | dist 0.003 horiz 0.001 rot 0.7 gripper 1.00 success True | lifted True dz 0.100
+EXPERT seed 1000008 right start_rot 112 | pre_err 0.003 pre_rot 0.5 switch True | dist 0.012 horiz 0.011 rot 0.6 gripper 1.00 success False | lifted True dz 0.101
+EXPERT seed 1000009 right start_rot 112 | pre_err 0.003 pre_rot 0.5 switch True | dist 0.009 horiz 0.003 rot 0.7 gripper 1.00 success True | lifted True dz 0.100
+EXPERT seed 1000011 left start_rot 121 | pre_err 0.003 pre_rot 0.2 switch True | dist 0.005 horiz 0.003 rot 0.6 gripper 1.00 success True | lifted True dz 0.100
+EXPERT seed 1000012 left start_rot 111 | pre_err 0.003 pre_rot 0.3 switch True | dist 0.005 horiz 0.004 rot 0.8 gripper 1.00 success True | lifted True dz 0.101
+EXPERT seed 1000013 left start_rot 118 | pre_err 0.003 pre_rot 0.3 switch True | dist 0.012 horiz 0.012 rot 0.8 gripper 1.00 success False | lifted True dz 0.099
+EXPERT seed 1000015 right start_rot 114 | pre_err 0.003 pre_rot 0.5 switch True | dist 0.010 horiz 0.005 rot 0.7 gripper 1.00 success True | lifted True dz 0.100
+EXPERT seed 1000016 right start_rot 107 | pre_err 0.003 pre_rot 0.5 switch True | dist 0.012 horiz 0.011 rot 0.6 gripper 1.00 success False | lifted True dz 0.100
+EXPERT_SUMMARY gate 7/12 lifted 12/12
+step: [92m1 / 400[0mstep: [92m2 / 400[0mstep: [92m3 / 400[0mstep: [92m4 / 400[0mstep: [92m5 / 400[0mstep: [92m6 / 400[0mstep: [92m7 / 400[0mstep: [92m8 / 400[0mstep: [92m9 / 400[0mstep: [92m10 / 400[0mstep: [92m11 / 400[0mstep: [92m12 / 400[0mstep: [92m1 / 400[0mstep: [92m2 / 400[0mstep: [92m3 / 400[0mstep: [92m4 / 400[0mstep: [92m5 / 400[0mstep: [92m6 / 400[0mstep: [92m7 / 400[0mstep: [92m8 / 400[0mstep: [92m9 / 400[0mstep: [92m10 / 400[0mstep: [92m11 / 400[0mstep: [92m12 / 400[0mMIRROR seeds L1000003 R1000000 canonical_rot_delta L [0.0467, 0.0752, 0.2113] R [0.049, 0.0777, 0.2112] max_diff 0.0025 norm 0.229
+MIRROR canonical start rot-error vec L [-1.3279999494552612, -0.9919999837875366, 0.9800000190734863] R [-1.2890000343322754, -1.0329999923706055, 0.9290000200271606]

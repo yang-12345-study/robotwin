@@ -1,0 +1,3 @@
+{"mode": "random", "layout": 2071226746, "step": 246, "stage": 0, "waypoint": 0, "distance": 0.11527673557139854, "horizontal": 0.029519601419822832, "grip_cmd": 1.0, "call": 1, "truth": "descend", "pid": 2269307, "kind": "close"}
+{"mode": "random", "layout": 1266514301, "step": 148, "stage": 0, "waypoint": 0, "distance": 0.1449217986343478, "horizontal": 0.012050626794380006, "grip_cmd": 0.914984257146716, "call": 1, "truth": "descend", "pid": 2269307, "kind": "close"}
+{"mode": "random", "layout": 1266514301, "step": 209, "stage": 0, "waypoint": 0, "distance": 0.1431625982108523, "horizontal": 0.007983812225963546, "grip_cmd": 0.9165196608752013, "call": 2, "truth": "descend", "pid": 2269307, "kind": "close"}

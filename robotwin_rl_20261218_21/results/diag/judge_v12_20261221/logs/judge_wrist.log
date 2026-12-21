@@ -1,0 +1,4 @@
+JUDGED 96 pos=36 neg=60 role=descend variant=wrist seconds=69
+JUDGED 96 pos=60 neg=36 role=close variant=wrist seconds=61
+JUDGED 108 pos=48 neg=60 role=grasped variant=wrist seconds=74
+JUDGED 108 pos=48 neg=60 role=lifted variant=wrist seconds=76

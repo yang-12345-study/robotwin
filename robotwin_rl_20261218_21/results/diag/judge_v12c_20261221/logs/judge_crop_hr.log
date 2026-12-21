@@ -1,0 +1,4 @@
+JUDGED 96 pos=36 neg=60 role=descend variant=crop_hr seconds=77
+JUDGED 96 pos=60 neg=36 role=close variant=crop_hr seconds=81
+JUDGED 108 pos=48 neg=60 role=grasped variant=crop_hr seconds=84
+JUDGED 108 pos=48 neg=60 role=lifted variant=crop_hr seconds=88

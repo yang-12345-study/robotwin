@@ -1,0 +1,21 @@
+{
+  "episode": "ep_1700101",
+  "seed": 1700101,
+  "checkpoint": "final",
+  "deterministic": true,
+  "side": 0,
+  "steps": 133,
+  "reached": true,
+  "distance": 0.004234414259124131,
+  "horizontal": 0.003871042006992316,
+  "waypoint": 1,
+  "terminated_disturbed": false,
+  "bottle_xy_displacement": 0.0,
+  "bottle_dz": 0.0,
+  "image_shape": [
+    240,
+    320,
+    3
+  ],
+  "disturbed": false
+}

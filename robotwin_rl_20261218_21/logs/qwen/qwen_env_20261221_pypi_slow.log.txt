@@ -1,0 +1,12 @@
+Mon Dec 21 08:39:55 AM CST 2026
+Using CPython 3.12.3 interpreter at: /usr/bin/python3
+Creating virtual environment at: qwen_vllm
+Activate with: source qwen_vllm/bin/activate
+Using Python 3.12.3 environment at: qwen_vllm
+Resolved 160 packages in 1m 54s
+Downloading torch (846.8MiB)
+Downloading nvidia-cudnn-cu12 (674.0MiB)
+Downloading nvidia-cusparse-cu12 (274.9MiB)
+Downloading vllm (417.9MiB)
+Downloading nvidia-nccl-cu12 (307.4MiB)
+Downloading nvidia-cublas-cu12 (566.8MiB)

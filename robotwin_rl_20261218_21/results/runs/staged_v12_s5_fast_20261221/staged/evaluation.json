@@ -1,0 +1,118 @@
+{
+  "steps": 1501184,
+  "training_seconds": 10882.406820610006,
+  "official_success_rate": 0.0,
+  "reached": {
+    "close": 1.0,
+    "lift": 0.0,
+    "transport": 0.0
+  },
+  "evaluations": [
+    {
+      "seed": 1000000,
+      "side": 1,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -0.00022914138008678364,
+      "goal_dist": 0.3037289562405081
+    },
+    {
+      "seed": 1000001,
+      "side": 1,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -0.0003659686386890959,
+      "goal_dist": 0.32155911348897587
+    },
+    {
+      "seed": 1000003,
+      "side": 0,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -5.3195767162339536e-06,
+      "goal_dist": 0.3067137772276796
+    },
+    {
+      "seed": 1000004,
+      "side": 0,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -0.00022177426897262986,
+      "goal_dist": 0.3243006641701947
+    },
+    {
+      "seed": 1000007,
+      "side": 0,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -8.66362373375118e-06,
+      "goal_dist": 0.32626240206877255
+    },
+    {
+      "seed": 1000008,
+      "side": 1,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": 0.0007774044035442351,
+      "goal_dist": 0.2872170495282545
+    },
+    {
+      "seed": 1000009,
+      "side": 1,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -4.587222741170294e-05,
+      "goal_dist": 0.33157932815001306
+    },
+    {
+      "seed": 1000011,
+      "side": 0,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -1.5941835570409957e-05,
+      "goal_dist": 0.3408316668050691
+    },
+    {
+      "seed": 1000012,
+      "side": 0,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -3.0203429767894363e-05,
+      "goal_dist": 0.2652089824255224
+    },
+    {
+      "seed": 1000013,
+      "side": 0,
+      "max_stage": 1,
+      "official_success": false,
+      "failure": null,
+      "step": 250,
+      "rise": -0.000288625392964148,
+      "goal_dist": 0.30693223150688215
+    }
+  ],
+  "unstable_seeds": [
+    1000002,
+    1000005,
+    1000006,
+    1000010
+  ]
+}

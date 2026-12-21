@@ -1,0 +1,20 @@
+{
+  "out": "runs/phase1v8_rot03_s1_fast_20261221",
+  "steps": 600000,
+  "n_envs": 8,
+  "rollout_total": 2048,
+  "batch": 256,
+  "lr": 0.0001,
+  "horizon": 160,
+  "eval": 10,
+  "seed": 1,
+  "log_std_init": -1.2,
+  "eval_every": 20000,
+  "curve_eval": 10,
+  "rot_weight": 0.3,
+  "ROT_WEIGHT": 0.3,
+  "PRE_ROT_TOL_deg": 20.0,
+  "ROT_TOL_deg": 14.999999999999998,
+  "HORIZ_TOL": 0.015,
+  "GRIPPER_OPEN": 0.8
+}

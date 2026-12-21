@@ -1,0 +1,1 @@
+{"step": 40000, "official_success_rate": 0.0, "reached_close": 0.0, "reached_lift": 0.0, "reached_transport": 0.0, "mean_goal_dist": 0.32194223207000067, "failures": {"disturbed": 2, "missed": 0, "dropped": 0}}

@@ -1,0 +1,115 @@
+Mon Dec 21 08:39:55 AM CST 2026
+
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]
+Fetching 16 files:  50%|█████     | 8/16 [00:02<00:02,  3.31it/s]
+Fetching 16 files:  75%|███████▌  | 12/16 [00:20<00:06,  1.67s/it]
+Fetching 16 files:  81%|████████▏ | 13/16 [16:12<03:44, 74.81s/it]
+Fetching 16 files:  88%|████████▊ | 14/16 [16:26<02:20, 70.49s/it]
+Fetching 16 files:  94%|█████████▍| 15/16 [27:19<01:49, 109.27s/it]
+Fetching 16 files: 100%|██████████| 16/16 [27:19<00:00, 102.48s/it]
+Fetching 16 files: 100%|██████████| 16/16 [27:19<00:00, 102.48s/it]
+Traceback (most recent call last):
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/urllib3/response.py", line 1067, in _raw_read
+    raise IncompleteRead(self._fp_bytes_read, self.length_remaining)
+urllib3.exceptions.IncompleteRead: IncompleteRead(3671647358 bytes read, 1230628586 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/requests/models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/urllib3/response.py", line 1291, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/urllib3/response.py", line 1179, in read
+    data = self._raw_read(amt)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/urllib3/response.py", line 1045, in _raw_read
+    with self._error_catcher():
+  File "/data/lzhaowang/mojoco_20261214/python311/lib/python3.11/contextlib.py", line 155, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/urllib3/response.py", line 949, in _error_catcher
+    raise ProtocolError(arg, e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(3671647358 bytes read, 1230628586 more expected)', IncompleteRead(3671647358 bytes read, 1230628586 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 332, in snapshot_download
+    thread_map(
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/tqdm/contrib/concurrent.py", line 191, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/tqdm/contrib/concurrent.py", line 163, in _executor_map
+    return list(ex.map(
+           ^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/python311/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/python311/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/python311/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/python311/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/data/lzhaowang/mojoco_20261214/python311/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 306, in _inner_hf_hub_download
+    return hf_hub_download(
+           ^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 994, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1304, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1742, in _download_to_tmp_and_move
+    http_get(
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 500, in http_get
+    for chunk in r.iter_content(chunk_size=constants.DOWNLOAD_CHUNK_SIZE):
+  File "/data/lzhaowang/mojoco_20261214/envs/teacher/lib/python3.11/site-packages/requests/models.py", line 939, in generate
+    raise ChunkedEncodingError(e)
+requests.exceptions.ChunkedEncodingError: ('Connection broken: IncompleteRead(3671647358 bytes read, 1230628586 more expected)', IncompleteRead(3671647358 bytes read, 1230628586 more expected))
+retry 1
+
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]
+Fetching 16 files:  75%|███████▌  | 12/16 [00:20<00:06,  1.67s/it]
+Fetching 16 files:  81%|████████▏ | 13/16 [11:52<02:44, 54.77s/it]
+Fetching 16 files:  88%|████████▊ | 14/16 [14:11<02:01, 60.82s/it]
+Fetching 16 files:  94%|█████████▍| 15/16 [14:53<00:59, 59.57s/it]
+Fetching 16 files: 100%|██████████| 16/16 [19:08<00:00, 71.79s/it]
+Fetching 16 files: 100%|██████████| 16/16 [19:08<00:00, 71.79s/it]
+DOWNLOAD_DONE /data/lzhaowang/robotwin_vlm_rl_20261216/models/Qwen3-VL-8B-Instruct
+Mon Dec 21 09:26:56 AM CST 2026
+17G	models/Qwen3-VL-8B-Instruct
+total 17134744
+drwxrwxr-x 3 lzhaowang lzhaowang       4096 Dec 21 09:26 .
+drwxrwxr-x 3 lzhaowang lzhaowang       4096 Dec 21 09:26 ..
+drwxrwxr-x 3 lzhaowang lzhaowang       4096 Dec 21 08:39 .cache
+-rw-rw-r-- 1 lzhaowang lzhaowang       5499 Dec 21 08:39 chat_template.json
+-rw-rw-r-- 1 lzhaowang lzhaowang       1474 Dec 21 08:39 config.json
+-rw-rw-r-- 1 lzhaowang lzhaowang        269 Dec 21 08:39 generation_config.json
+-rw-rw-r-- 1 lzhaowang lzhaowang       1519 Dec 21 08:39 .gitattributes
+-rw-rw-r-- 1 lzhaowang lzhaowang    1671839 Dec 21 08:39 merges.txt
+-rw-rw-r-- 1 lzhaowang lzhaowang 4902275944 Dec 21 09:19 model-00001-of-00004.safetensors
+-rw-rw-r-- 1 lzhaowang lzhaowang 4915962496 Dec 21 09:26 model-00002-of-00004.safetensors
+-rw-rw-r-- 1 lzhaowang lzhaowang 4999831048 Dec 21 09:21 model-00003-of-00004.safetensors
+-rw-rw-r-- 1 lzhaowang lzhaowang 2716270024 Dec 21 09:22 model-00004-of-00004.safetensors
+-rw-rw-r-- 1 lzhaowang lzhaowang      67759 Dec 21 08:39 model.safetensors.index.json
+-rw-rw-r-- 1 lzhaowang lzhaowang        390 Dec 21 08:39 preprocessor_config.json
+-rw-rw-r-- 1 lzhaowang lzhaowang       7133 Dec 21 08:39 README.md
+-rw-rw-r-- 1 lzhaowang lzhaowang      10868 Dec 21 08:39 tokenizer_config.json
+-rw-rw-r-- 1 lzhaowang lzhaowang    7032403 Dec 21 08:40 tokenizer.json
+-rw-rw-r-- 1 lzhaowang lzhaowang        385 Dec 21 08:40 video_preprocessor_config.json
+-rw-rw-r-- 1 lzhaowang lzhaowang    2776833 Dec 21 08:40 vocab.json

@@ -1,0 +1,15 @@
+{
+  "out": "runs/phase1v2_gatefix_armonly_20261218",
+  "steps": [
+    200000,
+    1,
+    1
+  ],
+  "rollout": 128,
+  "horizon": 160,
+  "eval": 10,
+  "seed": 0,
+  "arm_only": true,
+  "eval_every": 20000,
+  "curve_eval": 5
+}

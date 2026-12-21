@@ -1,0 +1,694 @@
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Using cpu device
+staged hint v13 (random): 1500000 steps
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Exception traceback:
+Traceback (most recent call last):
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Exception traceback:
+Traceback (most recent call last):
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Exception traceback:
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+Traceback (most recent call last):
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Unstable training layout: 2029278131
+Unstable training layout: 1343132101
+
+Unstable training layout: 185758887
+Unstable training layout: 2025311453
+
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 250      |
+|    ep_rew_mean     | -0.523   |
+|    success_rate    | 0        |
+| time/              |          |
+|    fps             | 11       |
+|    iterations      | 1        |
+|    time_elapsed    | 175      |
+|    total_timesteps | 2048     |
+---------------------------------
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.455      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 20          |
+|    iterations           | 2           |
+|    time_elapsed         | 199         |
+|    total_timesteps      | 4096        |
+| train/                  |             |
+|    approx_kl            | 0.013496256 |
+|    clip_fraction        | 0.137       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.54       |
+|    explained_variance   | 0.112       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.299       |
+|    n_updates            | 10          |
+|    policy_gradient_loss | -0.0242     |
+|    std                  | 0.301       |
+|    value_loss           | 0.767       |
+-----------------------------------------
+
+Unstable training layout: 642407867
+Unstable training layout: 1735423752
+Unstable training layout: 2041204318
+Unstable training layout: 1007914104
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.407      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 27          |
+|    iterations           | 3           |
+|    time_elapsed         | 224         |
+|    total_timesteps      | 6144        |
+| train/                  |             |
+|    approx_kl            | 0.014580389 |
+|    clip_fraction        | 0.132       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.54       |
+|    explained_variance   | 0.303       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0195      |
+|    n_updates            | 20          |
+|    policy_gradient_loss | -0.0263     |
+|    std                  | 0.301       |
+|    value_loss           | 0.118       |
+-----------------------------------------
+
+Unstable training layout: 2096514906
+Unstable training layout: 2083733054
+Unstable training layout: 175432366
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.364      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 32          |
+|    iterations           | 4           |
+|    time_elapsed         | 253         |
+|    total_timesteps      | 8192        |
+| train/                  |             |
+|    approx_kl            | 0.016277421 |
+|    clip_fraction        | 0.185       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.53       |
+|    explained_variance   | 0.708       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.000189    |
+|    n_updates            | 30          |
+|    policy_gradient_loss | -0.0323     |
+|    std                  | 0.301       |
+|    value_loss           | 0.0833      |
+-----------------------------------------
+
+Unstable training layout: 1305072005
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.291      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 36          |
+|    iterations           | 5           |
+|    time_elapsed         | 278         |
+|    total_timesteps      | 10240       |
+| train/                  |             |
+|    approx_kl            | 0.012628702 |
+|    clip_fraction        | 0.106       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.53       |
+|    explained_variance   | 0.247       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0192      |
+|    n_updates            | 40          |
+|    policy_gradient_loss | -0.0213     |
+|    std                  | 0.301       |
+|    value_loss           | 0.154       |
+-----------------------------------------
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.211      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 40          |
+|    iterations           | 6           |
+|    time_elapsed         | 302         |
+|    total_timesteps      | 12288       |
+| train/                  |             |
+|    approx_kl            | 0.015567854 |
+|    clip_fraction        | 0.196       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.53       |
+|    explained_variance   | 0.568       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0114     |
+|    n_updates            | 50          |
+|    policy_gradient_loss | -0.0306     |
+|    std                  | 0.301       |
+|    value_loss           | 0.0701      |
+-----------------------------------------
+
+Unstable training layout: 536715963
+Unstable training layout: 805476686
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.142      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 43          |
+|    iterations           | 7           |
+|    time_elapsed         | 329         |
+|    total_timesteps      | 14336       |
+| train/                  |             |
+|    approx_kl            | 0.014205063 |
+|    clip_fraction        | 0.187       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.52       |
+|    explained_variance   | 0.806       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0218     |
+|    n_updates            | 60          |
+|    policy_gradient_loss | -0.0314     |
+|    std                  | 0.3         |
+|    value_loss           | 0.0479      |
+-----------------------------------------
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.0786     |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 46          |
+|    iterations           | 8           |
+|    time_elapsed         | 356         |
+|    total_timesteps      | 16384       |
+| train/                  |             |
+|    approx_kl            | 0.014328591 |
+|    clip_fraction        | 0.156       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.51       |
+|    explained_variance   | 0.764       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.00325    |
+|    n_updates            | 70          |
+|    policy_gradient_loss | -0.0247     |
+|    std                  | 0.3         |
+|    value_loss           | 0.0503      |
+-----------------------------------------
+
+Unstable training layout: 1876194632
+Unstable training layout: 714732976
+Unstable training layout: 1746684329
+Unstable training layout: 931266767
+Unstable training layout: 1565114696
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | -0.0133     |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 48          |
+|    iterations           | 9           |
+|    time_elapsed         | 380         |
+|    total_timesteps      | 18432       |
+| train/                  |             |
+|    approx_kl            | 0.017941365 |
+|    clip_fraction        | 0.183       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.51       |
+|    explained_variance   | 0.804       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0161     |
+|    n_updates            | 80          |
+|    policy_gradient_loss | -0.0289     |
+|    std                  | 0.3         |
+|    value_loss           | 0.058       |
+-----------------------------------------
+
+Unstable training layout: 376446575
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 250         |
+|    ep_rew_mean          | 0.0541      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 50          |
+|    iterations           | 10          |
+|    time_elapsed         | 405         |
+|    total_timesteps      | 20480       |
+| train/                  |             |
+|    approx_kl            | 0.013650019 |
+|    clip_fraction        | 0.161       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.51       |
+|    explained_variance   | 0.849       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0103     |
+|    n_updates            | 90          |
+|    policy_gradient_loss | -0.022      |
+|    std                  | 0.3         |
+|    value_loss           | 0.0858      |
+-----------------------------------------
+
+Unstable training layout: 1872079227
+
+Unstable training layout: 878372582
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 249         |
+|    ep_rew_mean          | 0.0738      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 51          |
+|    iterations           | 11          |
+|    time_elapsed         | 436         |
+|    total_timesteps      | 22528       |
+| train/                  |             |
+|    approx_kl            | 0.009731802 |
+|    clip_fraction        | 0.101       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.51       |
+|    explained_variance   | 0.789       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.147       |
+|    n_updates            | 100         |
+|    policy_gradient_loss | -0.0134     |
+|    std                  | 0.3         |
+|    value_loss           | 0.222       |
+-----------------------------------------
+
+Unstable training layout: 1232740803
+Unstable training layout: 941468398
+Unstable training layout: 835830859
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.0849      |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 52          |
+|    iterations           | 12          |
+|    time_elapsed         | 465         |
+|    total_timesteps      | 24576       |
+| train/                  |             |
+|    approx_kl            | 0.012529653 |
+|    clip_fraction        | 0.0961      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.5        |
+|    explained_variance   | 0.715       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.179       |
+|    n_updates            | 110         |
+|    policy_gradient_loss | -0.0181     |
+|    std                  | 0.3         |
+|    value_loss           | 0.545       |
+-----------------------------------------
+
+Unstable training layout: 1623340030
+
+Unstable training layout: 1485423719
+Unstable training layout: 88134395
+Unstable training layout: 231467192
+Unstable training layout: 1166260808
+Unstable training layout: 1029612549
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.138       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 53          |
+|    iterations           | 13          |
+|    time_elapsed         | 498         |
+|    total_timesteps      | 26624       |
+| train/                  |             |
+|    approx_kl            | 0.011487769 |
+|    clip_fraction        | 0.121       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.5        |
+|    explained_variance   | 0.783       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0992      |
+|    n_updates            | 120         |
+|    policy_gradient_loss | -0.0181     |
+|    std                  | 0.3         |
+|    value_loss           | 0.268       |
+-----------------------------------------
+
+Unstable training layout: 1937687700
+
+Unstable training layout: 1712099425
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.218       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 54          |
+|    iterations           | 14          |
+|    time_elapsed         | 527         |
+|    total_timesteps      | 28672       |
+| train/                  |             |
+|    approx_kl            | 0.011628965 |
+|    clip_fraction        | 0.123       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.49       |
+|    explained_variance   | 0.948       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0122     |
+|    n_updates            | 130         |
+|    policy_gradient_loss | -0.0164     |
+|    std                  | 0.299       |
+|    value_loss           | 0.0512      |
+-----------------------------------------
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.29        |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 55          |
+|    iterations           | 15          |
+|    time_elapsed         | 552         |
+|    total_timesteps      | 30720       |
+| train/                  |             |
+|    approx_kl            | 0.009700112 |
+|    clip_fraction        | 0.101       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.49       |
+|    explained_variance   | 0.963       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.00435    |
+|    n_updates            | 140         |
+|    policy_gradient_loss | -0.0148     |
+|    std                  | 0.299       |
+|    value_loss           | 0.0399      |
+-----------------------------------------
+
+Unstable training layout: 972030353
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 248        |
+|    ep_rew_mean          | 0.348      |
+|    success_rate         | 0          |
+| time/                   |            |
+|    fps                  | 56         |
+|    iterations           | 16         |
+|    time_elapsed         | 581        |
+|    total_timesteps      | 32768      |
+| train/                  |            |
+|    approx_kl            | 0.01038433 |
+|    clip_fraction        | 0.109      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -1.49      |
+|    explained_variance   | 0.974      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.0067    |
+|    n_updates            | 150        |
+|    policy_gradient_loss | -0.0161    |
+|    std                  | 0.299      |
+|    value_loss           | 0.0334     |
+----------------------------------------
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.393       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 57          |
+|    iterations           | 17          |
+|    time_elapsed         | 607         |
+|    total_timesteps      | 34816       |
+| train/                  |             |
+|    approx_kl            | 0.011850308 |
+|    clip_fraction        | 0.141       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.48       |
+|    explained_variance   | 0.982       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.00761    |
+|    n_updates            | 160         |
+|    policy_gradient_loss | -0.0212     |
+|    std                  | 0.298       |
+|    value_loss           | 0.0282      |
+-----------------------------------------
+
+Unstable training layout: 301176158
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.411       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 57          |
+|    iterations           | 18          |
+|    time_elapsed         | 636         |
+|    total_timesteps      | 36864       |
+| train/                  |             |
+|    approx_kl            | 0.010010697 |
+|    clip_fraction        | 0.0733      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.47       |
+|    explained_variance   | 0.77        |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.175       |
+|    n_updates            | 170         |
+|    policy_gradient_loss | -0.0171     |
+|    std                  | 0.298       |
+|    value_loss           | 0.465       |
+-----------------------------------------
+
+Unstable training layout: 560168641
+Unstable training layout: 323956131
+Unstable training layout: 1609350677
+
+Unstable training layout: 1618650052
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.453       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 58          |
+|    iterations           | 19          |
+|    time_elapsed         | 669         |
+|    total_timesteps      | 38912       |
+| train/                  |             |
+|    approx_kl            | 0.008817259 |
+|    clip_fraction        | 0.0852      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.46       |
+|    explained_variance   | 0.831       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.0807      |
+|    n_updates            | 180         |
+|    policy_gradient_loss | -0.0156     |
+|    std                  | 0.298       |
+|    value_loss           | 0.316       |
+-----------------------------------------
+
+Unstable training layout: 1156577678
+Unstable training layout: 1756028434
+
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+
+CURVE {"step": 40000, "official_success_rate": 0.0, "reached_close": 0.0, "reached_lift": 0.0, "reached_transport": 0.0, "mean_goal_dist": 0.3230479306246693, "failures": {"disturbed": 0, "missed": 0, "dropped": 0}}
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 247         |
+|    ep_rew_mean          | 0.463       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 50          |
+|    iterations           | 20          |
+|    time_elapsed         | 804         |
+|    total_timesteps      | 40960       |
+| train/                  |             |
+|    approx_kl            | 0.010488697 |
+|    clip_fraction        | 0.0722      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.47       |
+|    explained_variance   | 0.716       |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.257       |
+|    n_updates            | 190         |
+|    policy_gradient_loss | -0.0163     |
+|    std                  | 0.299       |
+|    value_loss           | 0.563       |
+-----------------------------------------
+
+Unstable training layout: 795240641
+Unstable training layout: 1573933430
+Unstable training layout: 2080829626
+Unstable training layout: 1232416141
+
+Unstable training layout: 1437966409
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 247         |
+|    ep_rew_mean          | 0.474       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 51          |
+|    iterations           | 21          |
+|    time_elapsed         | 836         |
+|    total_timesteps      | 43008       |
+| train/                  |             |
+|    approx_kl            | 0.010503965 |
+|    clip_fraction        | 0.0937      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.48       |
+|    explained_variance   | 0.92        |
+|    learning_rate        | 0.0001      |
+|    loss                 | 0.023       |
+|    n_updates            | 200         |
+|    policy_gradient_loss | -0.0145     |
+|    std                  | 0.299       |
+|    value_loss           | 0.102       |
+-----------------------------------------
+
+Unstable training layout: 1817653883
+Unstable training layout: 21085804
+
+Unstable training layout: 1260966739
+
+Unstable training layout: 2127015249
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 246        |
+|    ep_rew_mean          | 0.468      |
+|    success_rate         | 0          |
+| time/                   |            |
+|    fps                  | 51         |
+|    iterations           | 22         |
+|    time_elapsed         | 868        |
+|    total_timesteps      | 45056      |
+| train/                  |            |
+|    approx_kl            | 0.01160028 |
+|    clip_fraction        | 0.133      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -1.48      |
+|    explained_variance   | 0.972      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.00834   |
+|    n_updates            | 210        |
+|    policy_gradient_loss | -0.0178    |
+|    std                  | 0.299      |
+|    value_loss           | 0.025      |
+----------------------------------------
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 247         |
+|    ep_rew_mean          | 0.482       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 52          |
+|    iterations           | 23          |
+|    time_elapsed         | 897         |
+|    total_timesteps      | 47104       |
+| train/                  |             |
+|    approx_kl            | 0.011929281 |
+|    clip_fraction        | 0.103       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.47       |
+|    explained_variance   | 0.946       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.00601    |
+|    n_updates            | 220         |
+|    policy_gradient_loss | -0.0155     |
+|    std                  | 0.299       |
+|    value_loss           | 0.0715      |
+-----------------------------------------
+
+Unstable training layout: 1258993925
+Unstable training layout: 1776321468
+Unstable training layout: 1648769075
+
+Unstable training layout: 909505658
+Unstable training layout: 67180475
+
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 248         |
+|    ep_rew_mean          | 0.501       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 52          |
+|    iterations           | 24          |
+|    time_elapsed         | 928         |
+|    total_timesteps      | 49152       |
+| train/                  |             |
+|    approx_kl            | 0.010187678 |
+|    clip_fraction        | 0.105       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.47       |
+|    explained_variance   | 0.935       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.0103     |
+|    n_updates            | 230         |
+|    policy_gradient_loss | -0.0202     |
+|    std                  | 0.298       |
+|    value_loss           | 0.0639      |
+-----------------------------------------
+
+Unstable training layout: 331499881

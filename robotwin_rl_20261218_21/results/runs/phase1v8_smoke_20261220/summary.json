@@ -1,0 +1,40 @@
+[
+  {
+    "phase": 1,
+    "steps": 4096,
+    "training_seconds": 72.44522318599775,
+    "stage_success_rate": 0.0,
+    "official_success_rate": 0.0,
+    "evaluations": [
+      {
+        "seed": 1000000,
+        "side": 1,
+        "step": 160,
+        "stage_success": false,
+        "official_success": false,
+        "distance": 0.40897990023701614,
+        "horizontal": 0.407942200281392,
+        "rot_deg": 82.86866084771651,
+        "gripper": 1.0,
+        "bottle_height": 0.7754647584609572,
+        "waypoint": 0,
+        "disturbed": false
+      },
+      {
+        "seed": 1000001,
+        "side": 1,
+        "step": 160,
+        "stage_success": false,
+        "official_success": false,
+        "distance": 0.40782839666205123,
+        "horizontal": 0.40730672978543736,
+        "rot_deg": 86.13627777569114,
+        "gripper": 1.0,
+        "bottle_height": 0.7755371185177926,
+        "waypoint": 0,
+        "disturbed": false
+      }
+    ],
+    "unstable_seeds": []
+  }
+]

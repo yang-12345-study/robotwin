@@ -1,0 +1,2 @@
+{"mode": "random", "layout": 185952218, "step": 219, "stage": 0, "waypoint": 0, "distance": 0.12433186640703718, "horizontal": 0.028459408900440984, "grip_cmd": 0.9925163649022578, "call": 1, "truth": "descend", "pid": 2269757, "kind": "close"}
+{"mode": "random", "layout": 1799667928, "step": 224, "stage": 0, "waypoint": 0, "distance": 0.09017049143605846, "horizontal": 0.02889541055327791, "grip_cmd": 1.0, "call": 1, "truth": "descend", "pid": 2269757, "kind": "close"}

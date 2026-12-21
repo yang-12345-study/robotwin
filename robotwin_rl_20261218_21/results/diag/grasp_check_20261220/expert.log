@@ -1,0 +1,26 @@
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Traceback (most recent call last):
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+ROW expert 1000000 right reached True down_deg 5 lifted True dz 0.100 23.6
+ROW expert 1000001 right reached True down_deg 4 lifted True dz 0.099 19.8
+ROW expert 1000003 left reached True down_deg 0 lifted True dz 0.103 12.8
+ROW expert 1000004 left reached True down_deg 4 lifted True dz 0.100 11.3
+ROW expert 1000007 left reached True down_deg 0 lifted True dz 0.100 15.5
+ROW expert 1000008 right reached True down_deg 5 lifted True dz 0.101 17.5
+ROW expert 1000009 right reached True down_deg 8 lifted True dz 0.100 21.8
+ROW expert 1000011 left reached True down_deg 2 lifted True dz 0.100 22.1
+ROW expert 1000012 left reached True down_deg 3 lifted True dz 0.103 17.3
+ROW expert 1000013 left reached True down_deg 4 lifted True dz 0.099 15.7
+ROW expert 1000015 right reached True down_deg 9 lifted True dz 0.100 16.7
+ROW expert 1000016 right reached True down_deg 5 lifted True dz 0.102 23.9
+ROW expert 1000017 left reached True down_deg 4 lifted True dz 0.100 15.8
+ROW expert 1000018 left reached True down_deg 0 lifted True dz 0.100 10.7
+ROW expert 1000019 left reached True down_deg 2 lifted True dz 0.100 21.7
+ROW expert 1000020 right reached True down_deg 8 lifted True dz 0.100 14.3
+ROW expert 1000023 left reached True down_deg 3 lifted True dz 0.100 17.3
+ROW expert 1000024 left reached True down_deg 0 lifted True dz 0.100 19.0
+ROW expert 1000025 right reached True down_deg 8 lifted True dz 0.100 18.6
+ROW expert 1000026 right reached True down_deg 8 lifted True dz 0.100 17.2

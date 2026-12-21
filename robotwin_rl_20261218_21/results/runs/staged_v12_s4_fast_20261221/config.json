@@ -1,0 +1,53 @@
+{
+  "out": "runs/staged_v12_s4_fast_20261221",
+  "steps": 1500000,
+  "n_envs": 8,
+  "rollout_total": 2048,
+  "batch": 256,
+  "lr": 0.0001,
+  "horizon": 250,
+  "eval": 10,
+  "seed": 4,
+  "log_std_init": -1.2,
+  "eval_every": 40000,
+  "curve_eval": 10,
+  "rot_weight": 0.3,
+  "descent_weight": 10.0,
+  "horiz_weight": 10.0,
+  "horiz_slack": 0.0,
+  "ACTION": "ee_delta",
+  "VERSION": "staged_v12",
+  "TASK": "full adjust_bottle",
+  "POS_STEP": 0.01,
+  "ROT_STEP": 0.05,
+  "ROT_WEIGHT": 0.3,
+  "GOAL": {
+    "-1.0": [
+      -0.25,
+      -0.12,
+      0.95
+    ],
+    "1.0": [
+      0.25,
+      -0.12,
+      0.95
+    ]
+  },
+  "CLOSE_DONE": 0.2,
+  "MISS_GRIP": 0.05,
+  "LIFT_DONE": 0.08,
+  "LIFT_CAP": 0.12,
+  "DROP_H": 0.03,
+  "HOLD_W": 10.0,
+  "GRIP_W": 1.0,
+  "LIFT_W": 10.0,
+  "GOAL_W": 4.0,
+  "BONUS": {
+    "1": 1.0,
+    "2": 0.5,
+    "3": 0.5
+  },
+  "SUCCESS_REWARD": 3.0,
+  "HORIZ_TOL": 0.015,
+  "GRIPPER_OPEN": 0.8
+}

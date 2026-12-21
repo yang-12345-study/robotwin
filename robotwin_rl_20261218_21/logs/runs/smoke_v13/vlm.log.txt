@@ -1,0 +1,150 @@
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+/data/lzhaowang/robotwin_vlm_rl_20261216/local_lib/sapien/__init__.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Using cpu device
+staged hint v13 (vlm): 8192 steps
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Exception traceback:
+Traceback (most recent call last):
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Exception traceback:
+Traceback (most recent call last):
+  File "/data/lzhaowang/robotwin_vlm_rl_20261216/RoboTwin/envs/robot/planner.py", line 15, in <module>
+    from curobo.types.math import Pose as CuroboPose
+ModuleNotFoundError: No module named 'curobo'
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+Unstable training layout: 2029278131
+Unstable training layout: 1343132101
+
+Unstable training layout: 1368590884
+Unstable training layout: 1098634959
+
+Unstable training layout: 185758887
+
+Unstable training layout: 2025311453
+
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 232      |
+|    ep_rew_mean     | 0.254    |
+|    success_rate    | 0        |
+| time/              |          |
+|    fps             | 32       |
+|    iterations      | 1        |
+|    time_elapsed    | 63       |
+|    total_timesteps | 2048     |
+---------------------------------
+
+Unstable training layout: 662442993
+
+[planner.py]: Something wrong happened when importing CuroboPlanner! Please check if Curobo is installed correctly. If the problem still exists, you can install Curobo from https://github.com/NVlabs/curobo manually.
+
+CURVE {"step": 4096, "official_success_rate": 0.0, "reached_close": 0.0, "reached_lift": 0.0, "reached_transport": 0.0, "mean_goal_dist": 0.32692866245741414, "failures": {"disturbed": 0, "missed": 0, "dropped": 0}}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 223         |
+|    ep_rew_mean          | 0.329       |
+|    success_rate         | 0           |
+| time/                   |             |
+|    fps                  | 38          |
+|    iterations           | 2           |
+|    time_elapsed         | 105         |
+|    total_timesteps      | 4096        |
+| train/                  |             |
+|    approx_kl            | 0.024352083 |
+|    clip_fraction        | 0.148       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.54       |
+|    explained_variance   | -0.0542     |
+|    learning_rate        | 0.0001      |
+|    loss                 | 1.22        |
+|    n_updates            | 10          |
+|    policy_gradient_loss | -0.0317     |
+|    std                  | 0.302       |
+|    value_loss           | 1.52        |
+-----------------------------------------
+
+Unstable training layout: 163426494
+
+Unstable training layout: 1735423752
+Unstable training layout: 2041204318
+Unstable training layout: 642407867
+Unstable training layout: 1007914104
+
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 232        |
+|    ep_rew_mean          | 0.293      |
+|    success_rate         | 0          |
+| time/                   |            |
+|    fps                  | 45         |
+|    iterations           | 3          |
+|    time_elapsed         | 133        |
+|    total_timesteps      | 6144       |
+| train/                  |            |
+|    approx_kl            | 0.04112911 |
+|    clip_fraction        | 0.17       |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -1.56      |
+|    explained_variance   | 0.419      |
+|    learning_rate        | 0.0001     |
+|    loss                 | 0.0188     |
+|    n_updates            | 20         |
+|    policy_gradient_loss | -0.0407    |
+|    std                  | 0.303      |
+|    value_loss           | 0.165      |
+----------------------------------------
+
+Unstable training layout: 2096514906
+Unstable training layout: 2083733054
+Unstable training layout: 175432366
+
+CURVE {"step": 8192, "official_success_rate": 0.0, "reached_close": 0.0, "reached_lift": 0.0, "reached_transport": 0.0, "mean_goal_dist": 0.32692866245741414, "failures": {"disturbed": 0, "missed": 0, "dropped": 0}}
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 233        |
+|    ep_rew_mean          | 0.187      |
+|    success_rate         | 0          |
+| time/                   |            |
+|    fps                  | 47         |
+|    iterations           | 4          |
+|    time_elapsed         | 174        |
+|    total_timesteps      | 8192       |
+| train/                  |            |
+|    approx_kl            | 0.01995587 |
+|    clip_fraction        | 0.167      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -1.57      |
+|    explained_variance   | 0.804      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.038     |
+|    n_updates            | 30         |
+|    policy_gradient_loss | -0.0361    |
+|    std                  | 0.303      |
+|    value_loss           | 0.0461     |
+----------------------------------------
+
+{"steps": 8192, "training_seconds": 174.1850916500116, "hints_replaced": 1022, "hints_by_kind": {"descend": 910, "close": 112}, "official_success_rate": 0.0, "reached": {"close": 0.0, "lift": 0.0, "transport": 0.0}, "evaluations": [{"seed": 1000000, "side": 1, "max_stage": 0, "official_success": false, "failure": null, "step": 250, "rise": 0.0, "goal_dist": 0.31764608906177366}, {"seed": 1000001, "side": 1, "max_stage": 0, "official_success": false, "failure": null, "step": 250, "rise": 0.0, "goal_dist": 0.32390389919775875}], "unstable_seeds": []}
